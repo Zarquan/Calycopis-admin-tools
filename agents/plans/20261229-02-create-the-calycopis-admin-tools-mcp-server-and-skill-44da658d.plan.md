@@ -252,7 +252,7 @@ logged, and tool output never echoes authorization headers.
 ## Status
 
 status: in-progress
-details: Implementation is complete on branch `20261229-zrq-admin-tools`. Unit and protocol tests pass (50 passed, 1 skipped), and the wheel builds. The gated live check passed against a mock-profile broker for the compute allocation/policy create, update and delete cycle; storage allocation/policy create, update and delete, identity creation and compute-pool create/update were also checked on the disposable broker. Awaiting commit approval and pull-request creation. The GitHub Actions secret names could not be verified with the available token and remain to be confirmed before publishing.
+details: Implemented in [`2f41b52`](https://github.com/uksrc/Calycopis-admin-tools/commit/2f41b52) on branch `20261229-zrq-admin-tools`. Unit and protocol tests pass (50 passed, 1 skipped), and the wheel builds. The gated live check passed against a mock-profile broker for the compute allocation/policy cycle; storage allocation/policy cycles, identity creation and compute-pool create/update were also checked on the disposable broker. The first PR is pending the upstream adminapi delete-operation issue and repository permissions. The GitHub Actions secret names could not be verified with the available token and remain to be confirmed before publishing.
 
 ## AIMetrics
 
@@ -295,6 +295,16 @@ AIMetrics: [
     "model": "deepseek-flash",
     "contribution": {
       "value": 20,
+      "units": "%"
+      }
+    },
+    {
+    "timestamp": "2026-12-29T12:56:00",
+    "name": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "contribution": {
+      "value": 2,
       "units": "%"
       }
     }
