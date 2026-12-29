@@ -252,8 +252,8 @@ logged, and tool output never echoes authorization headers.
 
 ## Status
 
-status: in-progress
-details: Implemented in [`2f41b52`](https://github.com/uksrc/Calycopis-admin-tools/commit/2f41b52) on branch `20261229-zrq-admin-tools`. Unit and protocol tests pass (50 passed, 1 skipped), and the wheel builds. The gated live check passed against a mock-profile broker for the compute allocation/policy cycle; storage allocation/policy cycles, identity creation and compute-pool create/update were also checked on the disposable broker. The first PR is pending repository permissions; the adminapi delete-operation feature request is [uksrc/Calycopis-adminapi#8](https://github.com/uksrc/Calycopis-adminapi/issues/8). The GitHub Actions secret names could not be verified with the available token and remain to be confirmed before publishing.
+status: implemented
+details: Implemented in [`2f41b52`](https://github.com/uksrc/Calycopis-admin-tools/commit/2f41b52), with plan updates in [`1c6d8ed`](https://github.com/uksrc/Calycopis-admin-tools/commit/1c6d8ed) and [`206fe4c`](https://github.com/uksrc/Calycopis-admin-tools/commit/206fe4c), and merged as [PR #1](https://github.com/uksrc/Calycopis-admin-tools/pull/1) in [`16eefa9`](https://github.com/uksrc/Calycopis-admin-tools/commit/16eefa9). Unit and protocol tests passed (50 passed, 1 skipped), and the wheel built. The gated live check passed against a mock-profile broker for the compute allocation/policy cycle; storage allocation/policy cycles, identity creation and compute-pool create/update were also checked on the disposable broker. The `UKSRC_REPO_USERNAME` and `UKSRC_REPO_PASSWORD` Actions secrets are configured; CI workflow [run 52526863470](https://github.com/uksrc/Calycopis-admin-tools/actions/runs/52526863470) succeeded and its [publish job](https://github.com/uksrc/Calycopis-admin-tools/actions/runs/52526863470/job/162510815485) published [`calycopis_admin_tools-0.1.0.dev0-py3-none-any.whl`](https://repo.dev.uksrc.org/repository/localpypi/packages/calycopis-admin-tools/0.1.0.dev0/calycopis_admin_tools-0.1.0.dev0-py3-none-any.whl) to the UKSRC Nexus repository. The adminapi delete-operation feature request remains open as [uksrc/Calycopis-adminapi#8](https://github.com/uksrc/Calycopis-adminapi/issues/8).
 
 ## AIMetrics
 
@@ -311,6 +311,16 @@ AIMetrics: [
     },
     {
     "timestamp": "2026-12-29T13:01:00",
+    "name": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "contribution": {
+      "value": 2,
+      "units": "%"
+      }
+    },
+    {
+    "timestamp": "2026-12-29T13:12:00",
     "name": "@deepseek-ai/dsh",
     "version": "0.2.2-rc.5",
     "model": "deepseek-flash",
