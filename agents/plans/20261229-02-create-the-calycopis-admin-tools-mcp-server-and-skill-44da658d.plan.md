@@ -242,7 +242,8 @@ logged, and tool output never echoes authorization headers.
    delete operation for identities or pools. There is no read tool for
    identities, and identity/pool creation cannot be undone through the admin
    API. The integration test therefore uses an existing compute pool and cleans
-   up only its temporary allocations and policies.
+   up only its temporary allocations and policies. The delete-operation feature
+   request is [uksrc/Calycopis-adminapi#8](https://github.com/uksrc/Calycopis-adminapi/issues/8).
  * A live-broker integration suite is not available in CI initially. The
    documented integration procedure and its result are part of the first
    delivery.
@@ -252,7 +253,7 @@ logged, and tool output never echoes authorization headers.
 ## Status
 
 status: in-progress
-details: Implemented in [`2f41b52`](https://github.com/uksrc/Calycopis-admin-tools/commit/2f41b52) on branch `20261229-zrq-admin-tools`. Unit and protocol tests pass (50 passed, 1 skipped), and the wheel builds. The gated live check passed against a mock-profile broker for the compute allocation/policy cycle; storage allocation/policy cycles, identity creation and compute-pool create/update were also checked on the disposable broker. The first PR is pending the upstream adminapi delete-operation issue and repository permissions. The GitHub Actions secret names could not be verified with the available token and remain to be confirmed before publishing.
+details: Implemented in [`2f41b52`](https://github.com/uksrc/Calycopis-admin-tools/commit/2f41b52) on branch `20261229-zrq-admin-tools`. Unit and protocol tests pass (50 passed, 1 skipped), and the wheel builds. The gated live check passed against a mock-profile broker for the compute allocation/policy cycle; storage allocation/policy cycles, identity creation and compute-pool create/update were also checked on the disposable broker. The first PR is pending repository permissions; the adminapi delete-operation feature request is [uksrc/Calycopis-adminapi#8](https://github.com/uksrc/Calycopis-adminapi/issues/8). The GitHub Actions secret names could not be verified with the available token and remain to be confirmed before publishing.
 
 ## AIMetrics
 
@@ -300,6 +301,16 @@ AIMetrics: [
     },
     {
     "timestamp": "2026-12-29T12:56:00",
+    "name": "@deepseek-ai/dsh",
+    "version": "0.2.2-rc.5",
+    "model": "deepseek-flash",
+    "contribution": {
+      "value": 2,
+      "units": "%"
+      }
+    },
+    {
+    "timestamp": "2026-12-29T13:01:00",
     "name": "@deepseek-ai/dsh",
     "version": "0.2.2-rc.5",
     "model": "deepseek-flash",

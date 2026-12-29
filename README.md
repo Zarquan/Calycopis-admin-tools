@@ -38,6 +38,16 @@
         "value": 2,
         "units": "%"
         }
+      },
+      {
+      "timestamp": "2026-12-29T13:01:00",
+      "name": "@deepseek-ai/dsh",
+      "version": "0.2.2-rc.5",
+      "model": "deepseek-flash",
+      "contribution": {
+        "value": 2,
+        "units": "%"
+        }
       }
     ]
 -->
@@ -197,7 +207,7 @@ CALYCOPIS_ADMIN_ALLOW_WRITES=true \
   pytest -q -m integration
 ```
 
-The admin API has no delete operation for identities or pools. The live test
+The admin API has no delete operation for identities or pools; the feature request is tracked in [uksrc/Calycopis-adminapi#8](https://github.com/uksrc/Calycopis-adminapi/issues/8). The live test
 uses an existing compute pool and creates, updates and removes temporary
 compute allocations and policies; it does not create permanent pool or identity
 records. It adds a temporary memory-floor policy while it runs, so use a
